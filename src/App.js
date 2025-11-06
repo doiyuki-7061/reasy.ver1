@@ -32,14 +32,14 @@ function App() {
 ===============================*/
   //ローカルストレージ情報取得
   useEffect(() => {
-    const savedBooks = localStorage.getItem('reasy');
+    const savedBooks = localStorage.getItem('reasy.ver1');
     if (savedBooks) {
       setBooks(JSON.parse(savedBooks));
     }
   }, []);
   //booksに作品が追加される度にストレージへ反映
   useEffect(() => {
-    localStorage.setItem('reasy', JSON.stringify(books));
+    localStorage.setItem('reasy.ver1', JSON.stringify(books));
   }, [books]);
   
 
