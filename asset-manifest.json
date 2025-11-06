@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/reasy.ver1/static/css/main.59f38461.css",
+    "main.js": "/reasy.ver1/static/js/main.510ceefa.js",
+    "static/js/453.a4168797.chunk.js": "/reasy.ver1/static/js/453.a4168797.chunk.js",
+    "index.html": "/reasy.ver1/index.html",
+    "main.59f38461.css.map": "/reasy.ver1/static/css/main.59f38461.css.map",
+    "main.510ceefa.js.map": "/reasy.ver1/static/js/main.510ceefa.js.map",
+    "453.a4168797.chunk.js.map": "/reasy.ver1/static/js/453.a4168797.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59f38461.css",
+    "static/js/main.510ceefa.js"
+  ]
+}
